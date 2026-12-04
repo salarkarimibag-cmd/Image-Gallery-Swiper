@@ -4,7 +4,7 @@ A modern and responsive image gallery built with **React**, **Swiper.js**, and *
 
 ## 🖥️ Live Demo
 
-👉 https://salarkarimibag-cmd.github.io/image-gallery-swiper
+👉 https://salarkarimibag-cmd.github.io/Image-Gallery-Swiper/
 
 ## 📸 Screenshot
 
